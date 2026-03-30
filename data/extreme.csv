@@ -1,0 +1,51 @@
+question,image_link,A,B,C,D,correct
+Stack và Queue khác nhau ở nguyên tắc nào?,NULL,Stack là FIFO còn Queue là LIFO,Stack là LIFO còn Queue là FIFO,Cả hai đều hoạt động theo FIFO,Cả hai đều hoạt động theo LIFO,B
+Linked List khác Array ở điểm nào?,NULL,Linked List luôn nhanh hơn Array nhiều,Linked List truy cập ngẫu nhiên O(1),Array ô nhớ liên tiếp Linked List dùng node,Array không thể lưu được kiểu chuỗi,C
+Hash collision xảy ra khi nào?,NULL,Khi bảng hash đã bị đầy hoàn toàn,Khi hai key khác nhau cho cùng giá trị hash,Khi hàm hash chạy quá chậm nên lỗi,Khi xóa phần tử ra khỏi bảng hash,B
+INNER JOIN trong SQL trả về gì?,NULL,Tất cả hàng của bảng bên trái,Tất cả hàng của cả hai bảng gộp,Chỉ những hàng khớp ở cả hai bảng,Chỉ những hàng không khớp hai bảng,C
+Primary Key có đặc điểm bắt buộc nào?,NULL,Có thể trùng giá trị giữa các hàng,Duy nhất và không NULL để định danh hàng,Bắt buộc phải là kiểu số nguyên int,Mỗi bảng có thể không cần Primary Key,B
+Độ phức tạp O(n²) thường ở thuật toán nào?,NULL,Tìm kiếm nhị phân trên mảng sắp xếp,Thuật toán sắp xếp trộn Merge Sort,Vòng lặp lồng nhau như Bubble Sort,Tìm kiếm tuyến tính trên danh sách,C
+Process và Thread khác nhau thế nào?,NULL,Thread chiếm nhiều tài nguyên hơn Process,Process có bộ nhớ riêng còn Thread chia sẻ,Process luôn chạy nhanh hơn Thread nhiều,Thread không thể chạy đồng thời được,B
+Mutex trong lập trình đa luồng dùng để?,NULL,Tăng tốc độ xử lý của các thread,Chỉ cho một thread truy cập tài nguyên,Tạo thêm thread mới khi cần thiết,Chia sẻ dữ liệu giữa các process,B
+Virtual Memory trong hệ điều hành là gì?,NULL,Bộ nhớ RAM ảo trên nền tảng cloud,Dùng một phần ổ cứng làm RAM bổ sung,Card đồ họa dùng để mô phỏng bộ nhớ,RAM dự phòng được gắn trên mainboard,B
+XSS (Cross-Site Scripting) là gì?,NULL,Tấn công từ chối dịch vụ làm sập server,Chèn mã độc JavaScript vào trang web,Dò mật khẩu bằng phương pháp vũ lực,Nghe lén dữ liệu trên kết nối mạng,B
+SQL Injection tấn công bằng cách nào?,NULL,Gửi hàng triệu request làm quá tải,Chèn lệnh SQL độc hại qua ô nhập liệu,Mã hóa toàn bộ dữ liệu của ứng dụng,Tấn công trực tiếp vào phần cứng server,B
+Authentication khác Authorization thế nào?,NULL,Cả hai hoàn toàn giống nhau về chức năng,Authentication xác minh ai còn Authorization kiểm tra quyền,Authorization luôn xảy ra trước Authentication,Authentication chỉ dùng mật khẩu mà thôi,B
+JWT (JSON Web Token) dùng để làm gì?,NULL,Nén và giảm kích thước dữ liệu JSON,Mã hóa toàn bộ cơ sở dữ liệu ứng dụng,Truyền thông tin xác thực an toàn không cần session,Tạo giao diện người dùng tương tác,C
+Cookie khác Session ở điểm nào?,NULL,Cookie lưu trên server còn Session trên client,Cookie lưu trên client còn Session trên server,Cookie luôn an toàn hơn Session rất nhiều,Cả hai đều được lưu trữ trên server,B
+WebSocket khác HTTP thông thường thế nào?,NULL,WebSocket đơn thuần nhanh hơn HTTP một chút,WebSocket giao tiếp hai chiều liên tục real-time,WebSocket chỉ dùng cho cuộc gọi video,HTTP luôn bảo mật hơn WebSocket nhiều,B
+Promise trong JavaScript dùng để?,NULL,Khai báo hằng số không thay đổi được,Xử lý tác vụ bất đồng bộ chờ kết quả,Tạo component giao diện người dùng,Định nghĩa kiểu dữ liệu cho biến,B
+Memory leak gây ra hậu quả gì?,NULL,Màn hình hiển thị bị tối đen hoàn toàn,Bộ xử lý CPU bị quá tải ngay lập tức,Chương trình dùng ngày càng nhiều RAM rồi crash,Ổ cứng bị hỏng vật lý không phục hồi,C
+MVC là viết tắt của gì?,NULL,Module - View - Controller trong kiến trúc,Model - View - Controller tách dữ liệu và giao diện,Memory - Virtual - Cache trong hệ thống,Manager - Validator - Connector kết nối,B
+Transaction trong database đảm bảo gì?,NULL,Chỉ đảm bảo tốc độ truy vấn nhanh hơn,ACID - thực hiện trọn vẹn hoặc hủy toàn bộ,Tự động tạo bản sao lưu dữ liệu mới,Mã hóa toàn bộ dữ liệu trong database,B
+Load balancing dùng để làm gì?,NULL,Tăng dung lượng ổ cứng cho server,Phân phối request đến nhiều server tránh quá tải,Mã hóa dữ liệu truyền đi trên mạng,Tạo bản sao database sang server khác,B
+CDN (Content Delivery Network) có lợi ích gì?,NULL,Tạo tên miền mới cho ứng dụng web,Phân phối nội dung từ server gần người dùng nhất,Bảo vệ ứng dụng khỏi tấn công SQL Injection,Tăng dung lượng lưu trữ trên server chính,B
+Caching trong phần mềm có mục đích gì?,NULL,Xóa bỏ các dữ liệu tạm không cần thiết,Lưu kết quả hay dùng để trả lời nhanh hơn,Nén file lại để tiết kiệm dung lượng ổ,Mã hóa response trước khi gửi cho client,B
+Rate limiting trong API dùng để?,NULL,Giới hạn kích thước của mỗi response,Giới hạn số request trong khoảng thời gian,Tăng tốc độ xử lý API lên nhiều lần,Xác thực danh tính người dùng gọi API,B
+REST API dùng phương thức HTTP nào để cập nhật toàn bộ?,NULL,GET,POST,PUT,PATCH,C
+GROUP BY trong SQL dùng để làm gì?,NULL,Sắp xếp kết quả theo thứ tự tăng dần,Nhóm các hàng cùng giá trị để dùng hàm tổng hợp,Lọc kết quả sau khi đã nhóm xong,Tạo index cho cột trong bảng dữ liệu,B
+Immutable object có nghĩa là gì?,NULL,Đối tượng không thể kế thừa từ lớp khác,Đối tượng không thể thay đổi sau khi tạo,Đối tượng chỉ có duy nhất một phương thức,Đối tượng không có bất kỳ thuộc tính nào,B
+Abstract class khác Interface thế nào?,NULL,Không có sự khác biệt gì giữa hai loại,Abstract class chứa code còn Interface chỉ khai báo,Interface luôn chạy nhanh hơn abstract class rất nhiều,Abstract class không cho phép kế thừa từ lớp khác được,B
+Số nhị phân 11111111 bằng bao nhiêu thập phân?,NULL,127,255,512,256,B
+O(log n) tương ứng với thuật toán nào?,NULL,Bubble Sort,Linear Search,Binary Search,Selection Sort,C
+RAM là bộ nhớ volatile nghĩa là gì?,NULL,Tốc độ đọc ghi rất nhanh,Mất dữ liệu khi mất điện,Chỉ đọc không ghi được,Có dung lượng rất lớn,B
+Inheritance trong OOP cho phép điều gì?,NULL,Tạo ra vòng lặp vô hạn trong chương trình,Lớp con kế thừa thuộc tính từ lớp cha,Hai hàm cùng tên chạy đồng thời song song,Mã hóa toàn bộ thuộc tính của đối tượng,B
+Stack là cấu trúc dữ liệu theo nguyên tắc?,NULL,FIFO - vào trước ra trước,Random - truy cập ngẫu nhiên,LIFO - vào sau ra trước,Sorted - tự động sắp xếp,C
+SQL là ngôn ngữ dùng để làm gì?,NULL,Lập trình game và đồ họa 3D,Truy vấn và thao tác cơ sở dữ liệu,Thiết kế giao diện trang web,Lập trình hệ thống nhúng IoT,B
+TCP khác UDP ở điểm quan trọng nào?,NULL,TCP luôn nhanh hơn UDP rất nhiều lần,TCP đảm bảo đủ đúng thứ tự còn UDP ưu tiên nhanh,TCP chỉ được dùng cho truyền video,UDP luôn an toàn hơn TCP rất nhiều lần,B
+Bubble Sort có độ phức tạp trung bình bao nhiêu?,NULL,O(n),O(n log n),O(n²),O(log n),C
+Private key và Public key dùng trong mã hóa nào?,NULL,Mã hóa đối xứng Symmetric,Hàm băm một chiều Hashing,Mã hóa bất đối xứng Asymmetric,Mã hóa Base64 encoding,C
+Deadlock trong hệ điều hành xảy ra khi nào?,NULL,Khi bộ xử lý CPU bị quá tải nặng,Khi hai tiến trình chờ nhau mãi mãi,Khi bộ nhớ RAM đã hết dung lượng,Khi ổ cứng lưu trữ đã bị đầy,B
+Lệnh git commit dùng để làm gì?,NULL,Tải code lên server từ xa trực tiếp,Lưu snapshot thay đổi vào lịch sử repo,Xóa branch cũ không còn sử dụng nữa,Tạo branch mới từ nhánh hiện tại,B
+HTTP mặc định dùng cổng số nào?,NULL,21,22,80,443,C
+Network Layer trong OSI chịu trách nhiệm gì?,NULL,Mã hóa và giải mã dữ liệu truyền đi,Định tuyến gói tin giữa các mạng khác nhau,Truyền dữ liệu giữa hai thiết bị kề nhau,Hiển thị giao diện cho người dùng cuối,B
+Docker container khác Virtual Machine thế nào?,NULL,Docker luôn an toàn hơn VM nhiều lần,Docker dùng chung kernel OS nên nhẹ và nhanh hơn,Docker chỉ chạy được trên hệ điều hành Linux,Docker yêu cầu phần cứng đặc biệt riêng,B
+Index trong cơ sở dữ liệu có tác dụng gì?,NULL,Xóa các dữ liệu bị trùng lặp tự động,Tăng tốc truy vấn tìm kiếm trong bảng lớn,Mã hóa dữ liệu nhạy cảm trong bảng,Tự động sao lưu dữ liệu định kỳ mỗi ngày,B
+RESTful API dùng phương thức nào để tạo mới?,NULL,GET,DELETE,POST,UPDATE,C
+Hàm đệ quy cần điều kiện bắt buộc nào?,NULL,Phải luôn dùng vòng lặp for bên trong,Base case để dừng tránh lặp vô hạn,Phải trả về kiểu số nguyên int bắt buộc,Phải gọi thêm một hàm khác bên trong,B
+NullPointerException trong Java xảy ra khi?,NULL,Khai báo biến sai kiểu dữ liệu quy định,Dùng đối tượng có giá trị null để gọi,Bộ nhớ heap đã bị hết dung lượng hoàn toàn,Viết sai cú pháp trong mã nguồn Java,B
+ACID trong database chữ A là viết tắt của?,NULL,Availability,Atomicity,Authorization,Automation,B
+Polymorphism trong OOP có nghĩa là gì?,NULL,Mỗi lớp chỉ có duy nhất một phương thức,Cùng giao diện nhưng nhiều cách thực thi,Không cho phép kế thừa giữa các lớp,Tất cả các lớp đều hoàn toàn giống nhau,B
+Race condition xảy ra khi nào?,NULL,Khi một luồng chạy quá nhanh bất thường,Nhiều luồng cùng đọc ghi dữ liệu chung gây sai,CPU không đủ mạnh để xử lý tất cả,Bộ nhớ bị tràn do cấp phát quá nhiều,B
+Big O notation O(1) biểu thị điều gì?,NULL,Thuật toán không thể thực hiện được gì,Thời gian thực thi không đổi mọi input,Thuật toán chạy đúng trong một giây,Chỉ xử lý được duy nhất một phần tử,B
+Hash table tìm kiếm trung bình có độ phức tạp?,NULL,O(n),O(n log n),O(1),O(log n),C

@@ -1,0 +1,51 @@
+question,image_link,A,B,C,D,correct
+Trình duyệt web nào do Google phát triển và phổ biến nhất?,NULL,Google Chrome là trình duyệt phổ biến,Trình duyệt Mozilla Firefox,Trình duyệt Microsoft Edge,Trình duyệt Safari của Apple,A
+Bluetooth thường được dùng để kết nối với thiết bị nào?,NULL,Kết nối tai nghe loa với điện thoại,Kết nối máy tính với Internet,Kết nối máy in với giấy in ra,Kết nối màn hình với ổ cứng,A
+Hệ điều hành Android được sử dụng chủ yếu trên thiết bị nào?,NULL,Trên điện thoại và máy tính bảng,Trên máy tính để bàn và laptop,Trên máy chơi game console,Trên đồng hồ thông minh Apple,A
+Cổng USB Type-C có đặc điểm gì nổi bật nhất?,NULL,Cắm hai chiều đều được và truyền nhanh,Chỉ dùng được cho máy tính bàn,Chỉ truyền dữ liệu không sạc được,Chỉ tương thích với thiết bị Apple,A
+Google Maps là ứng dụng giúp người dùng làm gì?,NULL,Tìm đường và xem bản đồ địa điểm,Chụp và chỉnh sửa ảnh đẹp,Nghe nhạc và podcast trực tuyến,Đọc tin tức và báo chí hàng ngày,A
+Ký hiệu @ trong địa chỉ email có vai trò gì?,NULL,Ngăn cách tên người dùng và tên miền,Báo hiệu địa chỉ email bị lỗi,Dùng để mã hóa mật khẩu email,Là ký hiệu trang trí cho đẹp mắt,A
+Mạng xã hội TikTok nổi tiếng vì loại nội dung gì?,NULL,Video ngắn với hiệu ứng âm nhạc vui,Bài viết blog dài chi tiết chuyên sâu,Hình ảnh chụp phong cảnh thiên nhiên,Phát trực tiếp các trận đấu thể thao,A
+Để bảo vệ tài khoản mạng xã hội nên đặt mật khẩu thế nào?,NULL,Kết hợp chữ hoa thường số và ký tự đặc biệt,Dùng ngày sinh để dễ nhớ mật khẩu,Dùng một từ đơn giản ngắn gọn đủ,Dùng tên mình làm mật khẩu dễ nhớ,A
+Phần mềm Excel thường dùng để xử lý loại dữ liệu gì?,NULL,Xử lý tính toán dữ liệu bảng số liệu,Xử lý và chỉnh sửa hình ảnh đẹp,Xử lý và biên tập video clip phim,Xử lý và ghi âm giọng nói âm thanh,A
+Tại sao nên tắt định vị GPS khi không cần thiết?,NULL,Vì GPS tốn pin và lộ vị trí cá nhân,Vì GPS làm chậm tốc độ mạng Internet,Vì GPS làm màn hình bị mờ đi nhiều,Vì GPS chiếm nhiều bộ nhớ lưu trữ,A
+AirDrop là tính năng chia sẻ file nhanh của hãng nào?,NULL,Của hãng Apple dành cho iPhone Mac,Của hãng Samsung Galaxy điện thoại,Của hãng Xiaomi điện thoại giá rẻ,Của hãng Huawei công nghệ Trung Quốc,A
+Microsoft là công ty đã tạo ra hệ điều hành nào phổ biến nhất?,NULL,Hệ điều hành Windows cho máy tính,Hệ điều hành macOS cho máy Mac,Hệ điều hành Linux mã nguồn mở,Hệ điều hành Android cho điện thoại,A
+Khi muốn tìm kiếm thông tin trên mạng bạn thường dùng công cụ nào?,NULL,Phần mềm Microsoft Word,Trình duyệt web như Google,Ứng dụng máy tính Calculator,Phần mềm chỉnh sửa ảnh,B
+USB là thiết bị nhỏ gọn cắm vào máy tính dùng để làm gì?,NULL,Kết nối Wi-Fi không dây,Lưu trữ và chuyển dữ liệu,Tăng tốc độ CPU xử lý,Sạc pin cho laptop xách tay,B
+Phần mềm nào được dùng phổ biến nhất để soạn thảo văn bản?,NULL,Microsoft Excel bảng tính,Microsoft Word soạn văn bản,PowerPoint trình chiếu bài,Microsoft Access cơ sở dữ liệu,B
+Wi-Fi là công nghệ cho phép thiết bị kết nối mạng theo cách nào?,NULL,Kết nối bằng cáp mạng LAN,Kết nối không dây qua sóng,Kết nối qua đường dây điện,Kết nối qua tín hiệu vệ tinh,B
+Khi máy tính bị treo không phản hồi bạn nên thử cách nào trước?,NULL,Tháo pin ra rồi lắp lại ngay,Nhấn tổ hợp Ctrl Alt Delete,Rút dây nguồn điện ra luôn,Đợi khoảng một tiếng đồng hồ,B
+Phần mềm diệt virus trên máy tính có chức năng chính là gì?,NULL,Tăng tốc độ xử lý của máy,Phát hiện và loại bỏ mã độc,Giúp máy kết nối mạng nhanh,Sao lưu dữ liệu tự động ngày,B
+Dấu hiệu nào cho thấy máy tính có thể đã nhiễm virus?,NULL,Màn hình hiển thị sắc nét hơn,Máy chậm và xuất hiện quảng cáo lạ,Pin máy tính sạc nhanh hơn trước,Âm thanh loa phát to hơn bình thường,B
+File có đuôi .jpg thường là loại file gì trên máy tính?,NULL,File âm thanh để nghe nhạc,File hình ảnh và bức ảnh chụp,File văn bản tài liệu Word,File video quay phim ngắn,B
+Khi tải ứng dụng trên điện thoại bạn thường vào đâu?,NULL,Vào trình duyệt web để tìm,Vào cửa hàng App Store hay CH Play,Vào phần cài đặt hệ thống máy,Vào ứng dụng thư viện ảnh máy,B
+Gmail là dịch vụ gì của Google dành cho người dùng?,NULL,Dịch vụ lưu trữ ảnh trực tuyến,Dịch vụ thư điện tử email miễn phí,Dịch vụ bản đồ chỉ đường online,Dịch vụ xem video trực tuyến,B
+Nút Caps Lock trên bàn phím có chức năng gì?,NULL,Xóa ký tự phía trước con trỏ,Bật tắt chế độ gõ chữ in hoa,Tăng độ sáng màn hình máy tính,Khóa bàn phím không cho gõ phím,B
+Bạn nhận email từ người lạ yêu cầu bấm link lạ nên làm gì?,NULL,Bấm vào link để xem nội dung,Không bấm link và xóa email đó đi,Chuyển tiếp email cho bạn bè xem,Trả lời email hỏi thêm thông tin,B
+Khi copy một đoạn văn bản bạn dùng tổ hợp phím nào?,NULL,Ctrl và phím X để cắt văn bản,Ctrl và phím V để dán văn bản,Ctrl và phím C để sao chép,Ctrl và phím Z để hoàn tác lệnh,C
+Phần mềm PowerPoint được dùng chủ yếu để làm gì?,NULL,Tạo bảng tính và biểu đồ số,Soạn thảo văn bản tài liệu dài,Tạo bài trình chiếu thuyết trình,Chỉnh sửa và cắt ghép video,C
+YouTube là nền tảng cho phép người dùng làm gì?,NULL,Gửi thư điện tử email miễn phí,Mua sắm trực tuyến qua mạng,Xem và chia sẻ video trực tuyến,Soạn thảo văn bản tài liệu,C
+Phím tắt Ctrl Z trên máy tính dùng để làm gì?,NULL,Sao chép nội dung đã chọn lên,Dán nội dung vừa sao chép xong,Hoàn tác thao tác vừa làm trước,Lưu file đang làm việc hiện tại,C
+Để kết nối máy in với máy tính cần có gì?,NULL,Chỉ cần đặt máy in gần máy tính,Chỉ cần bật máy in lên là đủ,Cáp kết nối và cài driver phù hợp,Chỉ cần kết nối chung mạng Wi-Fi,C
+Khi pin điện thoại nhanh hết bất thường nguyên nhân có thể là gì?,NULL,Do màn hình bị nứt vỡ hỏng,Do bộ nhớ lưu trữ đã hết trống,Do ứng dụng chạy ngầm quá nhiều,Do sim điện thoại bị hỏng lỗi,C
+File có đuôi .mp3 là loại file gì trên máy tính?,NULL,File hình ảnh độ phân giải cao,File văn bản tài liệu dạng Word,File âm thanh và bài hát nhạc,File nén nhiều file lại thành một,C
+Dịch vụ nào cho phép lưu trữ file trực tuyến trên đám mây?,NULL,Microsoft Paint chỉnh sửa ảnh,Windows Media Player nghe nhạc,Google Drive lưu trữ đám mây,Task Manager quản lý tác vụ,C
+Máy tính để bàn và laptop khác nhau rõ nhất ở điểm nào?,NULL,Laptop không thể kết nối mạng,Laptop không có bàn phím riêng,Laptop nhỏ gọn và mang đi được,Laptop không thể cài phần mềm,C
+Screenshot là thao tác gì trên máy tính và điện thoại?,NULL,Quay video màn hình thiết bị,Tắt màn hình để tiết kiệm pin,Chụp lại hình ảnh màn hình hiện tại,Thay đổi hình nền màn hình chính,C
+Khi quên mật khẩu tài khoản email bạn nên làm gì đầu tiên?,NULL,Tạo tài khoản email mới hoàn toàn,Nhờ người khác đăng nhập giúp mình,Bấm vào liên kết quên mật khẩu đặt lại,Gọi điện thoại cho tổng đài hỗ trợ,C
+Icon hình chiếc ổ khóa trên thanh địa chỉ web có ý nghĩa gì?,NULL,Trang web đang bị chặn truy cập,Bạn cần nhập mật khẩu để vào web,Trang web được mã hóa an toàn HTTPS,Trang web đang tải nội dung lên,C
+Khi muốn tắt ứng dụng bị treo trên Windows bạn mở gì?,NULL,Mở trình duyệt web lên trước,Mở Control Panel cài đặt hệ thống,Mở File Explorer quản lý file,Mở Task Manager để tắt ứng dụng,D
+Khi điện thoại bị chậm và lag nên thử cách đơn giản nào?,NULL,Thay màn hình mới cho máy luôn,Cập nhật hệ điều hành mới nhất,Đổi nhà mạng di động sang khác,Tắt ứng dụng ngầm và khởi động lại,D
+Ứng dụng Zalo trên điện thoại thuộc loại phần mềm gì?,NULL,Phần mềm chỉnh sửa ảnh chụp,Phần mềm nghe nhạc trực tuyến,Phần mềm quản lý tài chính cá nhân,Phần mềm nhắn tin và gọi điện,D
+Khi muốn in tài liệu từ máy tính bạn chọn lệnh nào?,NULL,Chọn lệnh Save để lưu file,Chọn lệnh Copy để sao chép file,Chọn lệnh Delete để xóa file đi,Chọn lệnh Print để in tài liệu,D
+Khi mua hàng online bạn nên chú ý điều gì để an toàn?,NULL,Chọn sản phẩm có giá rẻ nhất,Mua tại bất kỳ trang web nào,Không cần đọc đánh giá người mua,Kiểm tra uy tín người bán và trang web,D
+PDF là định dạng file thường dùng để làm gì?,NULL,Để chỉnh sửa ảnh chụp đẹp hơn,Để làm video trình chiếu thuyết trình,Để ghi âm giọng nói và âm thanh,Để chia sẻ tài liệu giữ nguyên định dạng,D
+RAM 8GB có nghĩa là máy tính có bao nhiêu bộ nhớ tạm?,NULL,Có 8 Gigabit bộ nhớ lưu trữ,Có 8000 Megabyte bộ nhớ tạm thời,Có 8 Terabyte bộ nhớ lưu trữ lớn,Có 8 Gigabyte bộ nhớ tạm thời,D
+Khi máy tính không kết nối được Wi-Fi nên kiểm tra gì trước?,NULL,Kiểm tra màn hình có bị nứt không,Kiểm tra chuột có hoạt động không,Kiểm tra loa máy có phát âm không,Kiểm tra Wi-Fi đã bật và mật khẩu đúng chưa,D
+Ứng dụng nào thích hợp nhất để học ngoại ngữ trên điện thoại?,NULL,Ứng dụng Instagram mạng xã hội,Ứng dụng Grab gọi xe di chuyển,Ứng dụng Shopee mua sắm trực tuyến,Ứng dụng Duolingo học ngoại ngữ,D
+Khi chụp ảnh trên điện thoại độ phân giải cao có nghĩa là gì?,NULL,Ảnh chụp sẽ có màu sắc rực rỡ hơn,Ảnh chụp sẽ có kích thước nhỏ gọn,Ảnh chụp sẽ tự động chỉnh sửa đẹp,Ảnh chụp sẽ sắc nét và chi tiết hơn,D
+Trên bàn phím máy tính phím Enter có chức năng gì?,NULL,Xóa ký tự đang gõ phía trước con trỏ,Tăng âm lượng loa của máy tính lên,Chuyển đổi ngôn ngữ bàn phím gõ,Xác nhận lệnh hoặc xuống dòng mới,D
+Phím F5 trên trình duyệt web có chức năng gì?,NULL,Đóng tab trình duyệt hiện tại,Lưu trang web vào bookmark đánh dấu,Mở tab mới trên trình duyệt web,Tải lại và làm mới trang web đang xem,D
+Để xem dung lượng còn trống của điện thoại vào đâu?,NULL,Vào ứng dụng máy ảnh Camera,Vào ứng dụng nhắn tin Messages,Vào ứng dụng gọi điện Phone,Vào phần Cài đặt rồi chọn Bộ nhớ,D
+Khi quên điện thoại ở nhà bạn vẫn có thể đăng nhập Zalo ở đâu?,NULL,Trên tivi thông minh Smart TV,Trên máy chơi game PlayStation,Trên đồng hồ thông minh smartwatch,Trên máy tính qua trình duyệt web,D
