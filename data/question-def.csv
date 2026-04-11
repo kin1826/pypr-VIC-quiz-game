@@ -1,0 +1,101 @@
+question,image_link,A,B,C,D,correct
+CPU là viết tắt của gì?,NULL,Central Processing Unit,Computer Personal Unit,Control Processing Unit,Core Program Unit,A
+RAM là viết tắt của gì?,NULL,Read Access Memory,Random Access Memory,Rapid Action Memory,Run All Memory,B
+GPU là viết tắt của gì?,NULL,General Processing Unit,Graphics Processing Unit,Global Program Unit,Gaming Pixel Unit,B
+Chức năng chính của CPU là gì?,NULL,Lưu trữ dữ liệu,Xử lý và tính toán dữ liệu,Hiển thị hình ảnh,Kết nối mạng,B
+RAM dùng để làm gì?,NULL,Lưu trữ dữ liệu lâu dài,Lưu trữ dữ liệu tạm thời khi máy đang hoạt động,Xử lý đồ họa,Kết nối Internet,B
+Ổ cứng (HDD/SSD) dùng để làm gì?,NULL,Xử lý dữ liệu,Lưu trữ dữ liệu lâu dài,Hiển thị hình ảnh,Kết nối mạng,B
+Cookie trên trình duyệt web dùng để làm gì?,NULL,Diệt virus,Lưu thông tin đăng nhập và tùy chọn của người dùng khi truy cập website,Tăng tốc Internet,Chặn quảng cáo,B
+Bộ nhớ Cache trong máy tính có chức năng gì?,NULL,Lưu trữ dữ liệu vĩnh viễn,Lưu tạm dữ liệu thường dùng để CPU truy xuất nhanh hơn,Kết nối Internet,Hiển thị đồ họa,B
+Khi tắt máy tính thì dữ liệu trong RAM sẽ như thế nào?,NULL,Vẫn còn nguyên,Bị mất hết,Chuyển sang ổ cứng tự động,Bị mã hóa,B
+USB là viết tắt của gì?,NULL,Universal Serial Bus,Ultra Speed Bridge,Unified System Board,Universal System Bridge,A
+Internet là gì?,NULL,Một phần mềm,Mạng máy tính toàn cầu kết nối hàng tỷ thiết bị,Một hệ điều hành,Một ngôn ngữ lập trình,B
+Máy tính 64-bit khác 32-bit chủ yếu ở điểm nào?,NULL,Màn hình to hơn,Xử lý được nhiều RAM hơn và tính toán nhanh hơn,Có nhiều cổng USB hơn,Chỉ khác về màu sắc vỏ máy,B
+Chế độ Incognito (ẩn danh) trên trình duyệt thực sự làm được gì?,NULL,Ẩn hoàn toàn mọi hoạt động trên Internet,Không lưu lịch sử duyệt web trên máy nhưng nhà mạng vẫn thấy,Tăng tốc duyệt web gấp đôi,Chặn hoàn toàn virus,B
+Trình duyệt web nào phổ biến nhất hiện nay?,NULL,Google Chrome,Internet Explorer,Microsoft Word,Windows Explorer,A
+Bluetooth dùng để làm gì?,NULL,Kết nối Internet tốc độ cao,Kết nối không dây tầm ngắn giữa các thiết bị,Lưu trữ dữ liệu đám mây,Tạo mạng LAN,B
+Hệ điều hành Windows là sản phẩm của công ty nào?,NULL,Apple,Google,Microsoft,IBM,C
+Bill Gates là đồng sáng lập công ty nào?,NULL,Apple,Google,Microsoft,Amazon,C
+Steve Jobs là đồng sáng lập công ty nào?,NULL,Microsoft,Apple,Google,Facebook,B
+Mark Zuckerberg sáng lập mạng xã hội nào?,NULL,Twitter,Instagram,Facebook,TikTok,C
+Elon Musk là CEO của công ty xe điện nào?,NULL,BMW,Ford,Toyota,Tesla,D
+Virus máy tính là gì?,NULL,Một phần mềm hữu ích,Chương trình độc hại có thể tự nhân bản và gây hại,Một loại phần cứng,Một tính năng của hệ điều hành,B
+Driver (trình điều khiển) trên máy tính có vai trò gì?,NULL,Diệt virus,Giúp hệ điều hành giao tiếp được với phần cứng như máy in hoặc card đồ họa,Tăng dung lượng ổ cứng,Kết nối Internet,B
+Khi format (định dạng) ổ cứng hoặc USB thì điều gì xảy ra?,NULL,Máy chạy nhanh hơn ngay lập tức,Toàn bộ dữ liệu trên ổ sẽ bị xóa,Ổ cứng được nâng cấp dung lượng,Hệ điều hành được cập nhật,B
+Khi máy tính bị nhiễm Ransomware thì điều gì xảy ra?,NULL,Máy chạy chậm hơn,Dữ liệu bị mã hóa và kẻ tấn công đòi tiền chuộc mới giải mã,Màn hình bị tối,Máy tự khởi động lại liên tục,B
+1 Byte bằng bao nhiêu Bit?,NULL,4 bit,8 bit,16 bit,32 bit,B
+Hệ thập lục phân (Hexadecimal) dùng các ký tự nào?,NULL,0-9 và A-F,0-9 và a-z,0 và 1,0-9 và A-Z,A
+Kết quả của phép tính nhị phân 1010 + 0110 là gì?,NULL,10000,1100,1111,10100,A
+Hệ nhị phân sử dụng những chữ số nào?,NULL,0 đến 9,0 và 1,1 đến 10,A đến F,B
+Trí tuệ nhân tạo (AI) là gì?,NULL,Một ngôn ngữ lập trình,Hệ thống máy tính có khả năng thực hiện tác vụ thông minh,Một loại phần cứng,Một trình duyệt web,B
+ChatGPT là sản phẩm của công ty nào?,NULL,Google,Microsoft,OpenAI,Meta,C
+Backup dữ liệu nghĩa là gì?,NULL,Xóa dữ liệu,Sao lưu dữ liệu để phòng mất mát,Mã hóa dữ liệu,Nén dữ liệu,B
+Open Source (mã nguồn mở) khác phần mềm thương mại ở điểm gì?,NULL,Mã nguồn mở chỉ dùng trên Linux,Mã nguồn mở được công khai cho mọi người xem sửa và phân phối tự do,Mã nguồn mở chạy nhanh hơn gấp đôi,Mã nguồn mở không có lỗi bảo mật,B
+Mạng LAN là loại mạng có phạm vi như thế nào?,NULL,Toàn cầu,Trong phạm vi nhỏ như tòa nhà hoặc trường học,Giữa các thành phố,Chỉ dùng trên điện thoại,B
+QR Code dùng để làm gì?,NULL,Trang trí,Lưu trữ thông tin và truy cập nhanh bằng camera,Chơi game,Kết nối Bluetooth,B
+Cloud Computing (Điện toán đám mây) là gì?,NULL,Máy tính bay trên mây,Sử dụng tài nguyên máy tính qua Internet,Một loại phần cứng,Một hệ điều hành,B
+Phishing là gì?,NULL,Một trò chơi,Lừa đảo trực tuyến để đánh cắp thông tin cá nhân,Một ngôn ngữ lập trình,Một loại phần cứng,B
+Mật khẩu mạnh nên có đặc điểm gì?,NULL,Chỉ dùng số,Kết hợp chữ hoa chữ thường số và ký tự đặc biệt,Dùng ngày sinh,Càng ngắn càng tốt,B
+Router trong mạng gia đình có chức năng chính là gì?,NULL,Lưu trữ dữ liệu,Phân phối kết nối Internet đến các thiết bị,Xử lý đồ họa,Diệt virus,B
+Hệ điều hành Android được phát triển dựa trên nền tảng nào?,NULL,Windows,macOS,Linux,iOS,C
+Chip Apple Silicon (M1 M2 M3) trong Macbook khác CPU Intel ở điểm gì?,NULL,Apple Silicon chỉ chạy được game,Apple Silicon dùng kiến trúc ARM tiết kiệm điện và hiệu năng cao hơn,Apple Silicon rẻ hơn Intel,Apple Silicon chỉ dùng cho iPhone,B
+Jeff Bezos là người sáng lập công ty nào?,NULL,Google,Amazon,Facebook,Netflix,B
+Google được sáng lập bởi ai?,NULL,Steve Jobs,Bill Gates,Larry Page và Sergey Brin,Jeff Bezos,C
+Siri là trợ lý ảo của hãng nào?,NULL,Google,Samsung,Apple,Microsoft,C
+Hệ điều hành là gì?,NULL,Một trình duyệt web,Phần mềm quản lý phần cứng và phần mềm của máy tính,Một ngôn ngữ lập trình,Một loại phần cứng,B
+Địa chỉ IP dùng để làm gì trong mạng máy tính?,NULL,Lưu trữ file,Định danh thiết bị để giao tiếp trong mạng,Tạo mật khẩu,Kết nối Bluetooth,B
+Đâu là đơn vị lưu trữ lớn nhất?,NULL,MB,GB,TB,KB,C
+Task Manager trên Windows dùng để làm gì?,NULL,Quản lý file,Xem và tắt các ứng dụng đang chạy cũng như theo dõi tài nguyên hệ thống,Cài đặt phần mềm mới,Kết nối Internet,B
+Thùng rác (Recycle Bin) trên máy tính dùng để làm gì?,NULL,Lưu file quan trọng,Chứa tạm các file đã xóa trước khi xóa vĩnh viễn,Cài đặt phần mềm,Kết nối mạng,B
+Phần mở rộng (extension) của file cho biết điều gì?,NULL,Kích thước file,Loại định dạng của file,Ngày tạo file,Tên tác giả,B
+Git là công cụ dùng để làm gì trong lập trình?,NULL,Viết tài liệu,Quản lý phiên bản mã nguồn và cộng tác nhóm,Chạy máy ảo,Thiết kế giao diện,B
+SSD khác HDD ở điểm chính nào mà người dùng dễ nhận thấy?,NULL,SSD rẻ hơn,SSD mở máy và chạy ứng dụng nhanh hơn nhiều,SSD nặng hơn,SSD lưu được ít hơn luôn,B
+Khi mở nhiều tab Chrome cùng lúc mà máy bị chậm thường do thiếu gì?,NULL,Ổ cứng,RAM,Card đồ họa,Nguồn điện,B
+Máy ảo (Virtual Machine) là gì?,NULL,Máy tính không có bàn phím,Phần mềm giả lập một máy tính hoàn chỉnh chạy bên trong máy thật,Máy tính chơi game,Một loại CPU đặc biệt,B
+Khi laptop hết pin nhưng chưa kịp lưu bài thì dữ liệu sẽ như thế nào?,NULL,Tự động lưu hết,Phần chưa lưu có thể bị mất,Dữ liệu vẫn còn trong RAM,Máy sẽ tự sạc,B
+Tại sao không nên dùng cùng một mật khẩu cho tất cả tài khoản?,NULL,Vì khó nhớ,Vì nếu một tài khoản bị lộ thì tất cả đều bị nguy hiểm,Vì mật khẩu sẽ hết hạn,Vì hệ thống không cho phép,B
+Bandwidth (băng thông) của đường truyền Internet nói lên điều gì?,NULL,Khoảng cách từ nhà đến nhà mạng,Lượng dữ liệu tối đa có thể truyền trong một giây,Số thiết bị kết nối được cùng lúc,Thời gian phản hồi của mạng,B
+Ổ cứng 1TB lưu được khoảng bao nhiêu bộ phim Full HD (mỗi phim ~2GB)?,NULL,Khoảng 50 phim,Khoảng 100 phim,Khoảng 500 phim,Khoảng 1000 phim,C
+Tại sao nên cập nhật phần mềm thường xuyên?,NULL,Để tốn thêm dung lượng,Để vá lỗi bảo mật và thêm tính năng mới,Để máy chạy chậm hơn,Để đổi giao diện cho vui,B
+Khi kết nối Wi-Fi công cộng (quán cà phê) thì nên cẩn thận điều gì?,NULL,Không nên dùng vì sóng yếu,Không nên đăng nhập ngân hàng vì có thể bị đánh cắp thông tin,Phải tắt Bluetooth,Phải bật chế độ máy bay,B
+NVIDIA và AMD là hai hãng nổi tiếng sản xuất linh kiện gì?,NULL,Bàn phím,Card đồ họa (GPU),Ổ cứng,Màn hình,B
+Màn hình có độ phân giải 4K nghĩa là gì?,NULL,Màn hình 4 inch,Màn hình hiển thị khoảng 4000 điểm ảnh theo chiều ngang cho hình ảnh sắc nét,Màn hình có 4 màu,Màn hình giá 4 triệu,B
+Tần số quét 144Hz trên màn hình gaming có nghĩa là gì?,NULL,Màn hình sáng gấp 144 lần,Màn hình hiển thị 144 khung hình mỗi giây giúp mượt hơn,Màn hình nặng 144kg,Màn hình có 144 cổng kết nối,B
+iPhone 15 sử dụng cổng sạc gì thay cho Lightning?,NULL,Micro USB,USB Type-C,Mini USB,Thunderbolt,B
+Samsung và Apple là hai hãng bán nhiều smartphone nhất thuộc hệ điều hành nào?,NULL,Samsung: Android - Apple: iOS,Samsung: iOS - Apple: Android,Cả hai đều dùng Android,Cả hai đều dùng Windows,A
+Overclocking CPU có nghĩa là gì?,NULL,Tắt CPU khi không dùng,Ép xung - chạy CPU vượt tốc độ mặc định để hiệu năng cao hơn nhưng sinh nhiều nhiệt hơn,Giảm điện áp CPU để tiết kiệm điện,Khóa không cho cập nhật driver,B
+Laptop gaming thường nặng và to hơn laptop thường vì lý do gì?,NULL,Để trông ngầu hơn,Vì cần tản nhiệt lớn và linh kiện mạnh hơn,Vì dùng nhiều pin hơn,Vì có nhiều cổng USB hơn,B
+Latency (độ trễ) trong mạng máy tính là gì?,NULL,Tốc độ tải file xuống,Thời gian để dữ liệu đi từ nguồn đến đích - càng thấp càng mượt,Số lượng thiết bị kết nối,Dung lượng ổ cứng còn trống,B
+Google Gemini là gì?,NULL,Một mạng xã hội,AI chatbot của Google tương tự ChatGPT,Một hệ điều hành,Một trình duyệt web,B
+API trong lập trình phần mềm là gì?,NULL,Một loại ngôn ngữ lập trình,Giao diện cho phép các phần mềm giao tiếp và chia sẻ dữ liệu với nhau,Một loại cơ sở dữ liệu,Một hệ điều hành,B
+Mã hóa (Encryption) dữ liệu có tác dụng gì?,NULL,Nén dữ liệu cho nhỏ hơn,Chuyển dữ liệu thành dạng không đọc được nếu không có khóa giải mã,Xóa dữ liệu khỏi ổ cứng,Tăng tốc truyền tải,B
+DNS trong mạng Internet có nhiệm vụ gì?,NULL,Diệt virus,Chuyển tên miền (google.com) thành địa chỉ IP để máy tính hiểu,Nén dữ liệu,Tăng tốc Wi-Fi,B
+HTTPS có chữ S ở cuối nghĩa là gì so với HTTP?,NULL,Speed (tốc độ),Secure (bảo mật - dữ liệu được mã hóa),Simple (đơn giản),Smart (thông minh),B
+Ngôn ngữ lập trình nào được coi là dễ học nhất cho người mới bắt đầu?,NULL,C++,Assembly,Python,Rust,C
+Firewall (Tường lửa) trên máy tính dùng để làm gì?,NULL,Tăng tốc Internet,Ngăn chặn truy cập trái phép và bảo vệ mạng,Lưu trữ dữ liệu,Chỉnh sửa ảnh,B
+Lập trình viên thường dùng phần mềm nào để viết code?,NULL,Microsoft Excel,Photoshop,Visual Studio Code,Windows Media Player,C
+Google Docs khác Microsoft Word ở điểm nào nổi bật?,NULL,Google Docs đẹp hơn,Google Docs chạy trực tiếp trên trình duyệt và nhiều người chỉnh sửa cùng lúc,Google Docs chỉ dùng trên điện thoại,Google Docs không gõ được tiếng Việt,B
+Linux là gì?,NULL,Một trình duyệt web,Một hệ điều hành mã nguồn mở phổ biến trên máy chủ,Một ngôn ngữ lập trình,Một phần mềm diệt virus,B
+1 Kilobyte (KB) xấp xỉ bằng bao nhiêu Byte?,NULL,100 Byte,512 Byte,1024 Byte,2048 Byte,C
+Xe tự lái của Tesla sử dụng công nghệ chính nào?,NULL,Bluetooth,Trí tuệ nhân tạo (AI) và cảm biến,Sóng radio AM/FM,Năng lượng gió,B
+Deepfake là gì mà mọi người lo ngại?,NULL,Một ứng dụng chụp ảnh,Dùng AI tạo video/hình ảnh giả mạo người thật rất giống thật,Một loại virus máy tính,Một mạng xã hội mới,B
+Khi bị hack tài khoản Facebook thì nên làm gì đầu tiên?,NULL,Tạo Facebook mới,Đổi mật khẩu ngay và bật xác minh 2 bước,Xóa ứng dụng Facebook,Gọi công an,B
+Xác minh 2 bước (2FA) khi đăng nhập nghĩa là gì?,NULL,Nhập mật khẩu 2 lần,Ngoài mật khẩu còn phải xác nhận thêm bằng mã OTP hoặc vân tay,Phải đăng nhập trên 2 thiết bị,Phải chờ 2 phút mới đăng nhập được,B
+VPN mà nhiều người hay dùng để làm gì?,NULL,Tăng dung lượng điện thoại,Ẩn danh và truy cập web bị chặn theo vùng,Tải game miễn phí,Tăng tốc Wi-Fi,B
+Tại sao không nên tải phần mềm crack/lậu?,NULL,Vì chạy chậm hơn,Vì có thể chứa virus hoặc mã độc ăn cắp dữ liệu,Vì giao diện xấu,Vì hết dung lượng,B
+Khi nhận tin nhắn lạ gửi link trúng thưởng thì nên làm gì?,NULL,Nhấn vào ngay để nhận thưởng,Không nhấn vào vì rất có thể là lừa đảo,Chuyển tiếp cho bạn bè cùng nhận,Gọi lại số đó,B
+Dark mode (chế độ tối) trên điện thoại có lợi ích gì?,NULL,Làm máy chạy nhanh hơn,Giảm mỏi mắt khi dùng ban đêm và tiết kiệm pin trên màn hình OLED,Tăng dung lượng bộ nhớ,Tăng tốc mạng,B
+Khi ổ cứng laptop gần đầy sẽ ảnh hưởng thế nào?,NULL,Không ảnh hưởng gì,Máy có thể chạy chậm và không cài thêm được ứng dụng,Máy sẽ tự xóa file,Màn hình bị tối đi,B
+Cổng USB Type-C có ưu điểm gì so với USB cũ?,NULL,Chỉ dùng được trên iPhone,Cắm được cả hai chiều và truyền dữ liệu nhanh hơn,Chỉ dùng để sạc pin,Rẻ hơn nhiều,B
+iCloud và Google Drive có điểm chung gì?,NULL,Đều là mạng xã hội,Đều là dịch vụ lưu trữ dữ liệu trên đám mây,Đều là trình duyệt web,Đều là hệ điều hành,B
+Tại sao máy tính cần quạt tản nhiệt hoặc tản nhiệt nước?,NULL,Để tạo âm thanh,Vì CPU và GPU tỏa nhiệt khi hoạt động cần được làm mát,Để đẩy bụi ra ngoài,Để trang trí cho đẹp,B
+Khi máy tính bị đơ (treo) thì tổ hợp phím nào thường dùng để mở Task Manager?,NULL,Ctrl + C,Ctrl + Alt + Delete,Alt + F4,Ctrl + Z,B
+Chế độ Sleep (ngủ) trên laptop khác Shutdown (tắt) ở điểm nào?,NULL,Sleep tắt máy hoàn toàn,Sleep giữ nguyên trạng thái làm việc trong RAM và tốn ít pin,Sleep nhanh hơn khi khởi động lại nhưng xóa hết dữ liệu,Không khác gì nhau,B
+Windows 11 yêu cầu tối thiểu bao nhiêu RAM?,NULL,2 GB,4 GB,8 GB,16 GB,B
+Khi pin laptop chai (yếu) thì biểu hiện thế nào?,NULL,Máy không bật được,Pin hết rất nhanh dù mới sạc đầy,Màn hình bị nhòe,Bàn phím bị liệt,B
+Tại sao nên tắt định vị (GPS) khi không cần?,NULL,Vì máy sẽ nổ,Vì tiết kiệm pin và bảo vệ quyền riêng tư,Vì mất tín hiệu gọi điện,Vì Wi-Fi sẽ bị ngắt,B
+Phần mềm diệt virus hoạt động bằng cách nào?,NULL,Xóa hết file trên máy,Quét và so sánh file với cơ sở dữ liệu mã độc đã biết,Tắt Internet,Khởi động lại máy liên tục,B
+PowerBank (sạc dự phòng) thường đo dung lượng bằng đơn vị gì?,NULL,GB,mAh,Watt,Volt,B
+Khi chụp ảnh trên điện thoại số Megapixel (MP) càng cao nghĩa là gì?,NULL,Ảnh đẹp hơn luôn,Ảnh có độ phân giải cao hơn (nhiều điểm ảnh hơn),Ảnh nhẹ hơn,Ảnh tự động chỉnh màu,B
+Tại sao nên đăng xuất tài khoản khi dùng máy tính công cộng?,NULL,Vì máy sẽ nhanh hơn,Vì người khác có thể truy cập vào tài khoản của mình,Vì tốn điện,Vì máy sẽ bị virus,B
+Màn hình cảm ứng trên điện thoại hoạt động theo nguyên lý nào phổ biến nhất?,NULL,Nhận diện giọng nói,Nhận diện sự thay đổi điện dung khi ngón tay chạm vào,Nhận diện ánh sáng,Nhận diện nhiệt độ,B
