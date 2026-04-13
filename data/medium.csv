@@ -1,0 +1,51 @@
+question,image_link,A,B,C,D,correct
+Trong máy tính bộ phận nào thực hiện các phép tính và xử lý lệnh chương trình?,NULL,Bộ nhớ RAM lưu tạm,Ổ cứng lưu trữ dữ liệu,Bộ xử lý trung tâm CPU,Card mạng kết nối mạng,C
+Khi tắt máy tính thì dữ liệu đang nằm trong RAM sẽ như thế nào?,NULL,Vẫn còn nguyên vẹn,Tự sao lưu vào ổ cứng,Được chuyển lên đám mây,Bị mất hoàn toàn hết,D
+GPU trong máy tính chuyên xử lý loại tác vụ nào nhiều nhất?,NULL,Xử lý đồ họa và hình ảnh,Xử lý kết nối Internet,Xử lý lưu trữ dữ liệu,Xử lý âm thanh và nhạc,A
+Giao thức HTTP được dùng chủ yếu để làm gì trên Internet?,NULL,Gửi email giữa các máy chủ,Kết nối tai nghe không dây,Truyền dữ liệu trang web,Mã hóa file lưu trữ,C
+Bộ nhớ ROM khác RAM ở đặc điểm chính nào?,NULL,ROM nhanh hơn RAM rất nhiều,ROM chỉ đọc và giữ khi tắt máy,ROM lưu dữ liệu tạm thời,ROM có dung lượng lớn hơn,B
+ChatGPT là sản phẩm trí tuệ nhân tạo do công ty nào phát triển?,NULL,Công ty Google DeepMind,Công ty Microsoft Research,Công ty Meta Platforms,Công ty OpenAI tạo ra,D
+Công ty nào tự thiết kế chip xử lý riêng cho cả máy Mac lẫn iPhone?,NULL,Apple tự thiết kế chip,Intel sản xuất chip xử lý,Samsung cung cấp chip,Qualcomm thiết kế chip,A
+Google được sáng lập bởi hai nhà khoa học máy tính nào?,NULL,Steve Jobs và Tim Cook,Larry Page và Sergey Brin,Bill Gates và Paul Allen,Jeff Bezos và Andy Jassy,B
+Meta là tên công ty mẹ sở hữu những nền tảng mạng xã hội nào?,NULL,Google và YouTube và Gmail,TikTok và Snapchat và X,Facebook và Instagram và WhatsApp,Amazon và Twitch và Reddit,C
+Ngôn ngữ lập trình nào được dùng phổ biến nhất để xây dựng trang web?,NULL,Ngôn ngữ Python phổ biến nhất,Ngôn ngữ C++ phổ biến nhất,Ngôn ngữ Swift phổ biến nhất,Ngôn ngữ JavaScript phổ biến nhất,D
+Dịch vụ điện toán đám mây nào đang chiếm thị phần lớn nhất thế giới?,NULL,Amazon Web Services dẫn đầu,Microsoft Azure dẫn đầu,Google Cloud Platform dẫn đầu,IBM Cloud Services dẫn đầu,A
+Khi truy cập trang web thì trình duyệt gửi yêu cầu đến đâu trước tiên?,NULL,Đến máy tính người dùng khác,Đến máy chủ lưu trang web đó,Đến ổ cứng trên máy của mình,Đến vệ tinh trên quỹ đạo,B
+Nếu máy tính không được cài hệ điều hành thì sẽ xảy ra điều gì?,NULL,Máy chỉ chạy chậm hơn thôi,Máy chỉ mất kết nối mạng,Máy không khởi động sử dụng được,Máy chỉ mất giao diện đồ họa,C
+Chế độ ẩn danh Incognito trên trình duyệt thực sự làm được gì?,NULL,Ẩn danh hoàn toàn trên mạng,Chặn tất cả virus quảng cáo,Tăng tốc truy cập Internet,Không lưu lịch sử trên máy đó,D
+Bluetooth là công nghệ kết nối thuộc loại nào?,NULL,Kết nối không dây tầm ngắn,Kết nối có dây tốc độ cao,Kết nối qua sóng vệ tinh,Kết nối bằng cáp quang,A
+Virus máy tính và Trojan khác nhau ở đặc điểm chính nào?,NULL,Trojan chỉ tấn công điện thoại,Virus tự lây lan còn Trojan giả phần mềm,Virus chỉ làm máy chạy chậm,Hai loại không có khác biệt gì,B
+Đơn vị nhỏ nhất để đo dữ liệu trong máy tính là gì?,NULL,Byte là đơn vị nhỏ nhất,Kilobyte là đơn vị nhỏ nhất,Bit là đơn vị nhỏ nhất,Megabyte là đơn vị nhỏ nhất,C
+Máy tính chỉ hiểu được số 0 và 1 vì lý do cơ bản nào?,NULL,Vì con người quy ước vậy,Vì bộ nhớ chỉ lưu hai số,Vì hai số đó dễ tính nhất,Vì phần cứng chỉ có hai trạng thái điện,D
+Machine Learning khác lập trình truyền thống ở điểm cốt lõi nào?,NULL,Máy tự học từ dữ liệu không cần lập trình từng bước,Máy tiêu thụ năng lượng điện nhiều hơn rất nhiều,Máy chỉ chạy được trên các siêu máy tính lớn,Máy xử lý tốc độ nhanh hơn lập trình thường,A
+Mạng LAN là loại mạng máy tính có phạm vi hoạt động thế nào?,NULL,Phạm vi kết nối toàn cầu,Phạm vi nhỏ như tòa nhà trường học,Phạm vi kết nối giữa các thành phố,Phạm vi chỉ dùng trên điện thoại,B
+Phishing là hình thức tấn công mạng hoạt động theo cách nào?,NULL,Phát tán virus qua USB,Làm quá tải máy chủ web,Gửi email giả để lừa lấy thông tin,Cài phần mềm gián điệp từ xa,C
+QR Code lưu được nhiều thông tin hơn mã vạch thường nhờ đặc điểm gì?,NULL,Nhờ dùng màu sắc để mã hóa,Nhờ kích thước lớn hơn nhiều,Nhờ dùng sóng radio để truyền,Nhờ mã hóa theo cả hai chiều ngang dọc,D
+Cloud Computing mang lại lợi ích chính nào cho người dùng phổ thông?,NULL,Chạy ứng dụng và lưu trữ qua Internet,Kết nối Bluetooth khoảng cách xa hơn,Tăng sức mạnh xử lý của CPU máy,Tải phần mềm với tốc độ nhanh hơn,A
+Cookie trên trình duyệt web được tạo ra nhằm mục đích chính gì?,NULL,Chặn quảng cáo độc hại trên web,Lưu thông tin để web nhận diện người dùng,Tăng tốc độ tải trang web nhanh hơn,Bảo vệ mật khẩu đăng nhập an toàn,B
+Tài khoản bị khóa tạm khi nhập sai mật khẩu nhiều lần nhằm mục đích gì?,NULL,Tiết kiệm tài nguyên của máy chủ,Để người dùng nhớ mật khẩu tốt hơn,Ngăn chặn tấn công dò mật khẩu tự động,Vì hệ thống xảy ra lỗi kỹ thuật,C
+Tại sao điện thoại trở nên nóng hơn rõ rệt khi chơi game đồ họa nặng?,NULL,Do pin bị chai và hỏng dần,Do màn hình phát sáng quá mức,Do sóng Wi-Fi tạo ra nhiều nhiệt,Do CPU và GPU hoạt động mạnh tỏa nhiệt,D
+Ransomware là loại mã độc có đặc điểm tấn công đặc trưng nào?,NULL,Mã hóa dữ liệu rồi đòi tiền chuộc,Làm máy tính chạy chậm dần dần,Khiến màn hình hiển thị tối đen,Khiến máy tự khởi động liên tục,A
+Python được chọn dạy cho người mới học lập trình chủ yếu vì sao?,NULL,Vì Python chạy nhanh hơn các ngôn ngữ khác,Cú pháp đơn giản dễ đọc giống tiếng Anh,Vì Python chỉ có rất ít lệnh cơ bản,Vì Python không cần phải cài đặt gì,B
+Linux thuộc loại phần mềm gì trong hệ thống máy tính?,NULL,Một trình duyệt web phổ biến,Một phần mềm diệt virus mạnh,Một hệ điều hành mã nguồn mở,Một ngôn ngữ lập trình máy tính,C
+1 Kilobyte xấp xỉ bằng bao nhiêu Byte?,NULL,Khoảng 100 Byte,Khoảng 512 Byte,Khoảng 2048 Byte,Khoảng 1024 Byte,D
+VPN mà nhiều người hay sử dụng mang lại tác dụng chính nào?,NULL,Ẩn danh và vượt chặn truy cập web,Tăng dung lượng bộ nhớ điện thoại,Tải ứng dụng trả phí miễn phí,Tăng tốc độ kết nối Wi-Fi,A
+Dark mode trên điện thoại mang lại lợi ích thực tế gì cho người dùng?,NULL,Làm máy chạy mượt nhanh hơn,Giảm mỏi mắt ban đêm và tiết kiệm pin,Tăng dung lượng bộ nhớ lưu trữ,Giúp sóng mạng mạnh ổn định hơn,B
+Thuật ngữ bug trong ngành phần mềm có nghĩa là gì?,NULL,Tính năng ẩn bí mật trong phần mềm,Một loại virus tấn công máy tính,Lỗi khiến chương trình hoạt động sai,Bản cập nhật mới cho phần mềm,C
+Cache trong máy tính và điện thoại có chức năng chính là gì?,NULL,Lưu trữ file một cách vĩnh viễn,Chặn virus và phần mềm độc hại,Tăng thêm dung lượng ổ cứng máy,Giữ tạm dữ liệu để truy cập nhanh hơn,D
+Máy ảo Virtual Machine cho phép người dùng làm được điều gì?,NULL,Chạy hệ điều hành khác trong máy thật,Kết nối Internet không cần Wi-Fi,Tăng tốc độ xử lý của CPU lên gấp đôi,Lưu trữ dữ liệu trên đám mây,A
+Google Gemini thuộc loại sản phẩm công nghệ nào?,NULL,Một mạng xã hội mới ra mắt,AI chatbot tương tự ChatGPT,Một hệ điều hành cho điện thoại,Một trình duyệt web thế hệ mới,B
+Xác minh 2 bước 2FA khi đăng nhập tài khoản có nghĩa là gì?,NULL,Phải nhập mật khẩu đúng hai lần,Phải đăng nhập trên hai thiết bị,Thêm xác nhận bằng mã OTP hoặc vân tay,Phải chờ đợi hai phút mới vào được,C
+Phần mềm mã nguồn mở khác phần mềm thương mại ở điểm nào?,NULL,Mã nguồn mở thường chạy chậm hơn,Mã nguồn mở hoàn toàn không có lỗi,Mã nguồn mở chỉ chạy trên Linux,Mã nguồn mở cho phép xem sửa code tự do,D
+Deepfake là công nghệ AI gây lo ngại vì khả năng đặc biệt nào?,NULL,Tạo video giả mạo khuôn mặt rất giống thật,Tự động chỉnh sửa ảnh trên điện thoại,Mã hóa dữ liệu cá nhân đòi tiền chuộc,Theo dõi vị trí người dùng từ xa,A
+Tại sao cập nhật phần mềm thường xuyên lại rất quan trọng?,NULL,Để giao diện phần mềm đẹp hơn,Để vá lỗi bảo mật và thêm tính năng,Để tăng dung lượng bộ nhớ máy,Để thay đổi ngôn ngữ lập trình,B
+Địa chỉ IP được dùng với mục đích chính nào trong mạng?,NULL,Trang trí hiển thị giao diện web,Tăng tốc truyền dữ liệu Internet,Định danh và phân biệt thiết bị trên mạng,Mã hóa dữ liệu khi truyền đi,C
+Pixel trên màn hình máy tính và điện thoại thực chất là gì?,NULL,Một loại vi xử lý đặc biệt,Một đơn vị đo tốc độ mạng,Một phần mềm hiển thị hình ảnh,Điểm ảnh nhỏ nhất tạo nên hình trên màn hình,D
+Tại sao không nên dùng chung một mật khẩu cho nhiều tài khoản?,NULL,Vì lộ một tài khoản thì tất cả đều gặp nguy,Vì các trang web sẽ bị xung đột lỗi,Vì mật khẩu sẽ hết hạn nhanh hơn,Vì hệ thống không cho phép trùng nhau,A
+HarmonyOS là hệ điều hành di động do hãng công nghệ nào phát triển?,NULL,Samsung Electronics phát triển,Huawei Technologies phát triển,Xiaomi Corporation phát triển,Sony Electronics phát triển,B
+PowerBank sạc dự phòng thường ghi dung lượng theo đơn vị nào?,NULL,Đơn vị Gigabyte GB,Đơn vị Watt công suất,Đơn vị Milliamp giờ mAh,Đơn vị Volt điện áp,C
+Màn hình cảm ứng thường không phản ứng khi chạm bằng bút thường vì sao?,NULL,Vì bút thường không đủ lực nhấn,Vì màn hình chỉ nhận được vân tay,Vì bút không đủ diện tích tiếp xúc,Vì màn hình cần tín hiệu điện từ cơ thể,D
+Sau khi xóa file khỏi Recycle Bin thì liệu có khôi phục được không?,NULL,Có thể dùng phần mềm nếu chưa bị ghi đè,Không thể khôi phục trong bất kỳ trường hợp,File tự động khôi phục sau khoảng 30 ngày,Chỉ quản trị viên hệ thống mới khôi phục được,A
+1 Byte trong máy tính bằng chính xác bao nhiêu Bit?,NULL,Bằng 2 Bit,Bằng 4 Bit,Bằng 16 Bit,Bằng 8 Bit,D
+Mạng Internet toàn cầu hoạt động dựa trên bộ giao thức nền tảng nào?,NULL,Bộ giao thức Bluetooth,Bộ giao thức TCP/IP,Bộ giao thức NFC,Bộ giao thức HDMI,B
+Khi ổ cứng laptop gần đầy thì máy tính bị ảnh hưởng ra sao?,NULL,Không ảnh hưởng gì cả,Màn hình hiển thị bị mờ dần,Máy chạy chậm và hết chỗ cài thêm,Máy sẽ tự xóa bớt file cũ,C
