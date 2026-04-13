@@ -1,6 +1,8 @@
 # 🎮 PYPR VIC Quiz Game
 
-Một dự án game trắc nghiệm đơn giản viết bằng Python, dùng để học và luyện tập lập trình qua nhiều phiên bản phát triển.
+Một dự án game trắc nghiệm đơn giản viết bằng Python do VIC (VKU IT CLUB), dùng để học và luyện tập lập trình qua nhiều phiên bản phát triển.
+
+Liên hệ: [VIC FANPAGE](https://www.facebook.com/vic.club.vku)
 
 ---
 
